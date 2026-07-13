@@ -1,0 +1,209 @@
+body{
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    background:#f4f5f7;
+    display:flex;
+}
+
+/* Sidebar */
+
+.sidebar{
+    width:250px;
+    min-height:100vh;
+    background:#08122f;
+    color:white;
+    position:fixed;
+    left:0;
+    top:0;
+}
+
+.logo-box{
+    text-align:center;
+    padding:25px 15px;
+}
+
+.logo{
+    width:80px;
+    height:80px;
+    border-radius:50%;
+    background:#1abc84;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin:auto;
+    font-size:30px;
+    font-weight:bold;
+}
+
+.logo-box h2{
+    margin:15px 0 5px;
+    color:white;
+}
+
+.logo-box p{
+    color:#d1d5db;
+    margin:0;
+}
+
+/* Menu */
+
+.menu{
+    margin-top:30px;
+    display:flex;
+    flex-direction:column;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    padding:18px 28px;
+    font-size:18px;
+    transition:.3s;
+}
+
+.menu a:hover,
+.menu a.active{
+    background:#1abc84;
+}
+
+/* Main */
+
+.main{
+    margin-left:250px;
+    width:calc(100% - 250px);
+    padding:30px;
+}
+
+/* Topbar */
+
+.topbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.back-btn,
+.logout-btn{
+    text-decoration:none;
+    background:#1abc84;
+    color:white;
+    padding:12px 25px;
+    border-radius:12px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.back-btn:hover,
+.logout-btn:hover{
+    background:#16a36f;
+}
+
+/* Heading */
+
+h1{
+    color:#08122f;
+    font-size:48px;
+    margin-bottom:25px;
+}
+
+/* Cards */
+
+.cards{
+    display:flex;
+    gap:25px;
+    margin-bottom:30px;
+}
+
+.card{
+    flex:1;
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+}
+
+.card h2{
+    margin:0;
+    font-size:42px;
+    color:#1abc84;
+    font-weight:bold;
+}
+
+.card p{
+    margin-top:12px;
+    color:#555;
+    font-size:20px;
+}
+
+/* Table Section */
+
+.table-section{
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+}
+
+.table-section h2{
+    color:#08122f;
+    margin-bottom:20px;
+    font-size:32px;
+}
+
+/* Table */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#1abc84;
+    color:white;
+    padding:15px;
+    text-align:left;
+    font-size:18px;
+}
+
+td{
+    padding:15px;
+    border-bottom:1px solid #e5e7eb;
+}
+
+tr:hover{
+    background:#f0fdf4;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .sidebar{
+        width:100%;
+        position:relative;
+        min-height:auto;
+    }
+
+    .main{
+        margin-left:0;
+        width:100%;
+        padding:15px;
+    }
+
+    .cards{
+        flex-direction:column;
+    }
+
+    .topbar{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    table{
+        display:block;
+        overflow-x:auto;
+    }
+}

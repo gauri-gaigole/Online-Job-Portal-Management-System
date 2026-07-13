@@ -1,0 +1,391 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f4f7fc;
+display:flex;
+}
+
+/* Sidebar */
+
+.sidebar{
+width:260px;
+height:100vh;
+background:#08142e;
+position:fixed;
+color:white;
+}
+
+.logo-box{
+padding:25px;
+text-align:center;
+}
+
+.logo{
+width:75px;
+height:75px;
+background:#1abc84;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+margin:auto;
+font-size:28px;
+font-weight:bold;
+color:white;
+}
+
+.logo-box h2{
+margin-top:15px;
+}
+
+.logo-box p{
+color:#d1d5db;
+font-size:14px;
+}
+
+.menu{
+display:flex;
+flex-direction:column;
+margin-top:40px;
+}
+
+.menu a{
+padding:16px 25px;
+text-decoration:none;
+color:white;
+font-weight:500;
+font-size:16px;
+transition:0.3s;
+}
+
+.menu a:hover,
+.menu .active{
+background:#1abc84;
+border-radius:12px;
+margin:0 12px;
+}
+
+/* Main */
+
+.main{
+margin-left:260px;
+width:100%;
+padding:30px;
+}
+
+/* Topbar */
+
+.topbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:white;
+padding:25px 30px;
+border-radius:25px;
+box-shadow:0 4px 15px rgba(0,0,0,0.05);
+}
+
+.topbar h1{
+font-size:38px;
+color:#08142e;
+}
+
+.job-name{
+margin-top:8px;
+font-size:16px;
+color:#6b7280;
+}
+
+/* Back Button */
+
+.back-btn{
+text-decoration:none;
+background:#1abc84;
+color:white;
+padding:12px 25px;
+border-radius:12px;
+font-weight:600;
+transition:0.3s;
+}
+
+.back-btn:hover{
+background:#16a085;
+}
+
+/* Count Card */
+
+.count-card{
+margin-top:25px;
+background:white;
+padding:25px;
+border-radius:20px;
+box-shadow:0 4px 15px rgba(0,0,0,0.06);
+width:280px;
+}
+
+.count-card h2{
+font-size:42px;
+color:#1abc84;
+}
+
+.count-card p{
+margin-top:8px;
+font-size:15px;
+color:#6b7280;
+}
+
+/* Applicants */
+
+.applicants-container{
+display:grid;
+grid-template-columns:repeat(auto-fill,minmax(450px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+/* Applicant Card */
+
+.applicant-card{
+background:white;
+padding:28px;
+border-radius:20px;
+box-shadow:0 5px 18px rgba(0,0,0,0.08);
+transition:0.3s;
+border-top:5px solid #1abc84;
+}
+
+.applicant-card:hover{
+transform:translateY(-5px);
+}
+
+/* Header */
+
+.card-header{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.profile-circle{
+width:75px;
+height:75px;
+border-radius:50%;
+background:#e8fff8;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:28px;
+color:#1abc84;
+}
+
+.card-header h2{
+color:#08142e;
+margin-bottom:5px;
+}
+
+/* Status */
+
+.status{
+background:#dcfce7;
+color:#15803d;
+padding:6px 14px;
+border-radius:20px;
+font-size:12px;
+font-weight:600;
+}
+
+/* Body */
+
+.card-body{
+margin-top:20px;
+}
+
+.card-body p{
+margin-bottom:14px;
+color:#374151;
+font-size:15px;
+}
+
+.card-body i{
+color:#1abc84;
+margin-right:8px;
+}
+
+/* User & Job IDs */
+
+.id-section{
+display:flex;
+gap:10px;
+flex-wrap:wrap;
+margin-bottom:18px;
+}
+
+.id-box{
+background:#e8fff8;
+color:#1abc84;
+padding:8px 14px;
+border-radius:25px;
+font-size:13px;
+font-weight:700;
+border:1px solid #b7f7df;
+box-shadow:0 2px 8px rgba(26,188,132,0.12);
+}
+
+/* Buttons */
+
+.card-actions{
+display:flex;
+gap:12px;
+margin-top:25px;
+flex-wrap:wrap;
+}
+
+.profile-btn,
+.shortlist-btn,
+.reject-btn{
+text-decoration:none;
+padding:12px 18px;
+border-radius:12px;
+font-size:14px;
+font-weight:600;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:8px;
+transition:all 0.3s ease;
+}
+
+/* Profile */
+
+.profile-btn{
+background:#08142e;
+color:white;
+}
+
+.profile-btn:hover{
+background:#10204a;
+transform:translateY(-3px);
+}
+
+/* Shortlist */
+
+.shortlist-btn{
+background:linear-gradient(135deg,#1abc84,#16a085);
+color:white;
+box-shadow:0 5px 15px rgba(26,188,132,0.25);
+}
+
+.shortlist-btn:hover{
+transform:translateY(-3px);
+box-shadow:0 10px 20px rgba(26,188,132,0.35);
+}
+
+/* Reject */
+
+.reject-btn{
+background:linear-gradient(135deg,#ef4444,#dc2626);
+color:white;
+box-shadow:0 5px 15px rgba(239,68,68,0.25);
+}
+
+.reject-btn:hover{
+transform:translateY(-3px);
+box-shadow:0 10px 20px rgba(239,68,68,0.35);
+}
+
+
+/* Shortlist Button */
+
+.shortlist-btn{
+background:linear-gradient(135deg,#1abc84,#16a085);
+color:white;
+text-decoration:none;
+padding:12px 20px;
+border-radius:12px;
+font-weight:600;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:8px;
+transition:0.3s;
+box-shadow:0 4px 12px rgba(26,188,132,0.25);
+}
+
+.shortlist-btn:hover{
+background:linear-gradient(135deg,#16a085,#138d75);
+transform:translateY(-3px);
+box-shadow:0 8px 18px rgba(26,188,132,0.35);
+}
+
+/* Reject Button */
+
+.reject-btn{
+background:linear-gradient(135deg,#ef4444,#dc2626);
+color:white;
+text-decoration:none;
+padding:12px 20px;
+border-radius:12px;
+font-weight:600;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:8px;
+transition:0.3s;
+box-shadow:0 4px 12px rgba(239,68,68,0.25);
+}
+
+.reject-btn:hover{
+background:linear-gradient(135deg,#dc2626,#b91c1c);
+transform:translateY(-3px);
+box-shadow:0 8px 18px rgba(239,68,68,0.35);
+}
+/* Mobile */
+
+@media(max-width:768px){
+
+.main{
+margin-left:0;
+padding:15px;
+}
+
+.sidebar{
+display:none;
+}
+
+.topbar{
+flex-direction:column;
+gap:15px;
+align-items:flex-start;
+}
+
+.topbar h1{
+font-size:28px;
+}
+
+.applicants-container{
+grid-template-columns:1fr;
+}
+
+.count-card{
+width:100%;
+}
+
+.card-actions{
+flex-direction:column;
+}
+
+.profile-btn,
+.shortlist-btn,
+.reject-btn{
+text-align:center;
+width:100%;
+justify-content:center;
+}
+}
+
+
